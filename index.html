@@ -1,65 +1,158 @@
+
 <!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="style.css" rel="stylesheet">
-    <title>bakemannのポートフォリオ</title>
-  </head>
-  <body>
-    <h1>bakemann</h1>
-    <h2>About</h2>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="style.css" rel="stylesheet">
+
+  <title>bakemann | Portfolio</title>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">bakemann.</div>
+
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#works">Works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero">
+    <p class="subtitle">WELCOME TO MY PORTFOLIO</p>
+    <h1>Hi, I'm bakemann.</h1>
     <p>
-      Javascript,Python,C++の使用経験あり
-      Kotlinはcodexを利用したバイブコーダー
+      Exploring Technology, Programming and Creative Development.
     </p>
+  </section>
 
-    <h3>Profile</h3>
-    <ul>
-      <li>bakemann</li>
-      <li>Japan</li>
-      <li>ネットワークトラブル、デバック作業</li>
-    </ul>
+  <!-- About -->
+  <section id="about">
+    <h2>About</h2>
 
-    <h3>Skills</h3>
-    <table>
-      <tr>
-        <th>OS</th>
-        <td>Windows, Ubuntu, Macintosh</td>
-      </tr>
-      <tr>
-        <th>Engine, Frameworks</th>
-        <td>Unity,UE5</td>
-      </tr>
-      <tr>
-        <th>Tool, MiddleWare</th>
-        <td>Git,Codex</td>
-      </tr>
-    </table>
+    <div class="card">
+      <p>
+        JavaScript、Python、C++の使用経験があります。
+        KotlinはCodexを利用した開発経験があります。
+      </p>
 
-    <h3>Works</h3>
-    <ul>
-      <li>
-        作った作品
-        <ul>
-          <li><a href="https://github.com/TUSBAD">TUSB_AD</a></li>
-        </ul>
-      </li>
-    </ul>
+      <h3>Profile</h3>
 
-    <h3>Contact</h3>
-    <ul>
-      <li>Discord / bakemann</a></li>
-    </ul>
+      <ul class="content-list">
+        <li>Name: bakemann</li>
+        <li>Location: Japan</li>
+        <li>Interest: ネットワークトラブル、デバッグ作業</li>
+      </ul>
+    </div>
+  </section>
 
-    <h3>History</h3>
-    <table>
-      <tr>
-        <th>2026 年</th>
-        <td><a href="https://zen.ac.jp//">Zen大学</a> 入学</td>
-      </tr>
-    </table>
-    <h3>Open Proccessing</h3>
-    <iframe src="https://openprocessing.org/sketch/3073124/embed/" width="400" height="400"></iframe>
-  </body>
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="card">
+      <table>
+        <tr>
+          <th>OS</th>
+          <td>Windows, Ubuntu, Macintosh</td>
+        </tr>
+
+        <tr>
+          <th>Engine / Frameworks</th>
+          <td>Unity, UE5</td>
+        </tr>
+
+        <tr>
+          <th>Tools / Middleware</th>
+          <td>Git, Codex</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works">
+    <h2>Works</h2>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <h3>TUSB_AD</h3>
+        <p>GitHub Project</p>
+        <a href="https://github.com/TUSBAD"
+           target="_blank"
+           rel="noopener noreferrer">
+          View on GitHub →
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OpenProcessing -->
+  <section id="creative">
+    <h2>Creative Works</h2>
+
+    <div class="card">
+      <h3>OpenProcessing</h3>
+
+      <div class="embed-container">
+        <iframe
+          src="https://openprocessing.org/sketch/3073124/embed/"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p>Interactive Creative Coding</p>
+    </div>
+  </section>
+
+  <!-- History -->
+  <section id="history">
+    <h2>History</h2>
+
+    <div class="card">
+      <table>
+        <tr>
+          <th>2026</th>
+          <td>
+            <a href="https://zen.ac.jp/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Zen大学
+            </a>
+            入学
+          </td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+
+    <div class="card">
+      <p>Discord: bakemann</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 bakemann. All Rights Reserved.</p>
+</footer>
+
+</body>
 </html>
